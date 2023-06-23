@@ -1,6 +1,5 @@
 This repository is a fork of [deep-diver/LLM-As-Chatbot](https://github.com/deep-diver/LLM-As-Chatbot).
-The only difference from the original repo is the [`.dstack.yml`](https://github.com/dstackai/LLM-As-Chatbot/blob/main/.dstack.yml) file, which allows you to run LLM-As-Chatbot in your cloud account with a single command.
-This file allows you to run LLM-As-Chatbot in your cloud with a single `dstack run` command, automatically provisioning cloud resources for you.
+The only difference from the original repo is the [`.dstack.yml`](https://github.com/dstackai/LLM-As-Chatbot/blob/main/.dstack.yml) file, which allows you to run LLM-As-Chatbot in your cloud with a single `dstack run` command, automatically provisioning cloud resources for you.
 
 ## 1. Install and set up `dstack`
 
