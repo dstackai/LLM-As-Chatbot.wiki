@@ -5,7 +5,7 @@ This file allows you to run LLM-As-Chatbot in your cloud with a single `dstack r
 ## 1. Install and set up `dstack`
 
 ```shell
-pip install "dstack[was,gcp,azure]" -U
+pip install "dstack[aws,gcp,azure]" -U
 dstack start
 ```
 
