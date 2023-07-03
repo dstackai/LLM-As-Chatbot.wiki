@@ -41,7 +41,7 @@ dstack init
 Use the `dstack run` command:
 
 ```shell
-dstack run . --build
+dstack run .
 ```
 
 This command will build the environment and run LLM-As-Chatbot in your cloud.
