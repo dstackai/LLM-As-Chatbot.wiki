@@ -1,7 +1,14 @@
 This repository is a fork of [deep-diver/LLM-As-Chatbot](https://github.com/deep-diver/LLM-As-Chatbot).
 The only difference from the original repo is the [`.dstack.yml`](https://github.com/dstackai/LLM-As-Chatbot/blob/main/.dstack.yml) file, which allows you to run LLM-As-Chatbot in your cloud with a single `dstack run` command, automatically provisioning cloud resources for you.
 
-## 1. Install and set up `dstack`
+## 1. Clone the repository
+
+```shell
+git clone https://github.com/dstackai/LLM-As-Chatbot.git
+cd LLM-As-Chatbot
+```
+
+## 2. Install and set up `dstack`
 
 ```shell
 pip install "dstack[aws,gcp,azure,lambda]" -U
@@ -11,7 +18,7 @@ dstack start
 Once the server is up, make sure to log in and [create a project](https://dstack.ai/docs/guides/projects/) with your cloud credentials (AWS, GCP, or Azure). After creating the project, copy its  `dstack config` command and run it locally to configure the CLI to use this project.
 
 
-## 2. Create a profile
+## 3. Create a profile
 
 Create a [`.dstack/profiles.yml`](https://dstack.ai/docs/guides/tasks/#profiles) file that points to the created project and describes the resources.
 
@@ -28,7 +35,7 @@ profiles:
     default: true
 ```
 
-## 3. Initialization
+## 4. Initialization
 
 Run the `dstack init` command:
 
@@ -36,7 +43,7 @@ Run the `dstack init` command:
 dstack init
 ```
 
-## 4. Run the app in your cloud
+## 5. Run the app in your cloud
 
 Use the `dstack run` command:
 
