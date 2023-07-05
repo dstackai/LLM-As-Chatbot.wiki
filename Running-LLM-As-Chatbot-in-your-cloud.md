@@ -4,7 +4,7 @@ The only difference from the original repo is the [`.dstack.yml`](https://github
 ## 1. Install and set up `dstack`
 
 ```shell
-pip install "dstack[aws,gcp,azure]" -U
+pip install "dstack[aws,gcp,azure,lambda]" -U
 dstack start
 ```
 
@@ -45,8 +45,6 @@ dstack run .
 ```
 
 This command will build the environment and run LLM-As-Chatbot in your cloud.
-
-<img width="1728" alt="dstack-llm-as-chatbot-dstack-run" src="https://github.com/dstackai/LLM-As-Chatbot/assets/54148038/f257fbb3-f896-4ff3-a9ac-7d9b6266449a">
 
 `dstack` will automatically forward the port to your local machine, providing secure and convenient access.
 
